@@ -1,0 +1,3197 @@
+{
+ "meta": {
+  "title": "工程项目管理概论 · 选择题与判断题",
+  "source": "《工程项目管理概论》999 复习提纲",
+  "count": 130,
+  "schema": "ds-quiz-bank-v1"
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "一、项目与项目管理基础"
+  },
+  {
+   "no": 2,
+   "title": "二、项目组织与环境"
+  },
+  {
+   "no": 3,
+   "title": "三、项目整合管理"
+  },
+  {
+   "no": 4,
+   "title": "四、项目范围管理"
+  },
+  {
+   "no": 5,
+   "title": "五、项目进度管理"
+  },
+  {
+   "no": 6,
+   "title": "六、项目成本管理"
+  },
+  {
+   "no": 7,
+   "title": "七、项目质量管理"
+  },
+  {
+   "no": 8,
+   "title": "八、项目风险管理"
+  }
+ ],
+ "questions": [
+  {
+   "uid": "gc1-01",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "1.1",
+   "stem": "关于项目的“一次性”，理解正确的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "项目持续时间一定很短"
+    },
+    {
+     "key": "B",
+     "text": "项目有确定的开始和结束时间"
+    },
+    {
+     "key": "C",
+     "text": "项目成果可以重复"
+    },
+    {
+     "key": "D",
+     "text": "项目结束后可以推倒重来"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "“一次性”指项目有确定的开始和结束时间，不是指持续时间很短。"
+  },
+  {
+   "uid": "gc1-02",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "1.2",
+   "stem": "下列哪项不属于项目的五个基本特征？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "一次性"
+    },
+    {
+     "key": "B",
+     "text": "独特性"
+    },
+    {
+     "key": "C",
+     "text": "目标明确性"
+    },
+    {
+     "key": "D",
+     "text": "成果可重复"
+    }
+   ],
+   "answer": "D",
+   "answerKey": "D",
+   "explanation": "项目的五个基本特征：一次性、独特性、目标明确性、资源约束性、后果的不可挽回性。"
+  },
+  {
+   "uid": "gc1-03",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "1.3",
+   "stem": "关于里程碑，说法正确的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "里程碑占用时间但不消耗资源"
+    },
+    {
+     "key": "B",
+     "text": "里程碑是重要时间点，不占用时间、不消耗资源"
+    },
+    {
+     "key": "C",
+     "text": "里程碑必须可核实"
+    },
+    {
+     "key": "D",
+     "text": "里程碑就是可交付成果"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "里程碑是项目中的重要时间点，不占用时间、也不消耗资源。"
+  },
+  {
+   "uid": "gc1-04",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "1.4",
+   "stem": "关于可交付成果，说法正确的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "只需口头确认"
+    },
+    {
+     "key": "B",
+     "text": "必须可以测量、核实"
+    },
+    {
+     "key": "C",
+     "text": "不一定是工作成果"
+    },
+    {
+     "key": "D",
+     "text": "可以随意更改"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "可交付成果是某种可以测量、核实的工作成果或事项，必须可核实。"
+  },
+  {
+   "uid": "gc1-05",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "1.5",
+   "stem": "项目生命周期一般归纳为哪四个阶段？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "启动、规划、执行、收尾"
+    },
+    {
+     "key": "B",
+     "text": "启动、设计、施工、验收"
+    },
+    {
+     "key": "C",
+     "text": "规划、执行、监控、收尾"
+    },
+    {
+     "key": "D",
+     "text": "立项、招标、实施、结算"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "项目生命周期一般归纳为启动、规划、执行、收尾四个阶段，监控贯穿始终。"
+  },
+  {
+   "uid": "gc1-06",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "1.6",
+   "stem": "股票价格波动、房地产投资属于哪类风险？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "纯粹风险"
+    },
+    {
+     "key": "B",
+     "text": "投机风险"
+    },
+    {
+     "key": "C",
+     "text": "技术风险"
+    },
+    {
+     "key": "D",
+     "text": "自然风险"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "投机风险可能损失也可能获利，如股票价格波动、房地产投资。"
+  },
+  {
+   "uid": "gc1-07",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "1.7",
+   "stem": "火灾造成的财产损失属于哪类风险？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "投机风险"
+    },
+    {
+     "key": "B",
+     "text": "纯粹风险"
+    },
+    {
+     "key": "C",
+     "text": "管理风险"
+    },
+    {
+     "key": "D",
+     "text": "市场风险"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "纯粹风险只能带来损失、不能带来利益，如火灾造成的财产损失。"
+  },
+  {
+   "uid": "gc1-08",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "1.8",
+   "stem": "关于风险与收益的关系，正确的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "风险与收益无关"
+    },
+    {
+     "key": "B",
+     "text": "风险与收益具有对称性，要获得收益就要承担相应风险"
+    },
+    {
+     "key": "C",
+     "text": "风险越大收益一定越小"
+    },
+    {
+     "key": "D",
+     "text": "风险完全由人主观决定"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "风险与收益具有对称性，要获得收益就要承担相应风险。"
+  },
+  {
+   "uid": "gc1-09",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "1.9",
+   "stem": "项目的一次性意味着项目持续时间一定很短。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "“一次性”指项目有确定的开始和结束时间，不是指持续时间很短。"
+  },
+  {
+   "uid": "gc1-10",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "1.10",
+   "stem": "项目是为创造独特的产品、服务或成果而进行的临时性工作。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "这是项目的定义。"
+  },
+  {
+   "uid": "gc1-11",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "1.11",
+   "stem": "里程碑不占用时间，也不消耗资源。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "里程碑是项目中的重要时间点，不占用时间、也不消耗资源。"
+  },
+  {
+   "uid": "gc1-12",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "1.12",
+   "stem": "项目生命周期四个阶段的划分方法是唯一的。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "四阶段的具体划分方法并不唯一。"
+  },
+  {
+   "uid": "gc1-13",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "1.13",
+   "stem": "风险是客观存在的，不以人的意志为转移。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "风险客观存在，不以人的意志为转移。"
+  },
+  {
+   "uid": "gc1-14",
+   "chapter": 1,
+   "chapterTitle": "一、项目与项目管理基础",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "1.14",
+   "stem": "纯粹风险既可能带来损失，也可能带来利益。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "纯粹风险只能带来损失、不能带来利益。"
+  },
+  {
+   "uid": "gc2-01",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "2.1",
+   "stem": "在职能型组织中，项目经理的权力（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "最大"
+    },
+    {
+     "key": "B",
+     "text": "很小或没有"
+    },
+    {
+     "key": "C",
+     "text": "与职能经理相同"
+    },
+    {
+     "key": "D",
+     "text": "完全自主"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "职能型组织中项目经理权力很小或没有，项目协调靠职能经理。"
+  },
+  {
+   "uid": "gc2-02",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "2.2",
+   "stem": "项目经理享有最大限度决策自主权、命令统一的是哪种组织？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "职能型"
+    },
+    {
+     "key": "B",
+     "text": "项目型"
+    },
+    {
+     "key": "C",
+     "text": "弱矩阵"
+    },
+    {
+     "key": "D",
+     "text": "平衡矩阵"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "项目型组织中项目经理享有最大限度的决策自主权，命令统一。"
+  },
+  {
+   "uid": "gc2-03",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "2.3",
+   "stem": "矩阵型组织中，项目经理权力递增的顺序是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "强矩阵→平衡矩阵→弱矩阵"
+    },
+    {
+     "key": "B",
+     "text": "弱矩阵→平衡矩阵→强矩阵"
+    },
+    {
+     "key": "C",
+     "text": "职能型→项目型→矩阵型"
+    },
+    {
+     "key": "D",
+     "text": "平衡矩阵→弱矩阵→强矩阵"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "矩阵型组织：弱矩阵→平衡矩阵→强矩阵，权力递增。"
+  },
+  {
+   "uid": "gc2-04",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "2.4",
+   "stem": "矩阵型组织的主要缺点是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "项目结束后成员缺乏保障"
+    },
+    {
+     "key": "B",
+     "text": "成员受项目经理与职能经理双重领导，易产生职责冲突"
+    },
+    {
+     "key": "C",
+     "text": "项目协调靠职能经理"
+    },
+    {
+     "key": "D",
+     "text": "资源配置重复"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "矩阵型组织成员受项目经理与职能经理双重领导，易产生职责冲突。"
+  },
+  {
+   "uid": "gc2-05",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "2.5",
+   "stem": "项目管理办公室（PMO）中，控制程度最高、直接管理和控制项目的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "支持型"
+    },
+    {
+     "key": "B",
+     "text": "控制型"
+    },
+    {
+     "key": "C",
+     "text": "指令型"
+    },
+    {
+     "key": "D",
+     "text": "协调型"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "指令型 PMO 控制程度最高，直接管理和控制项目，项目经理由其指定并向其报告。"
+  },
+  {
+   "uid": "gc2-06",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "2.6",
+   "stem": "PMO 中只提供模板、培训与支持、控制程度最低的类型是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "支持型"
+    },
+    {
+     "key": "B",
+     "text": "控制型"
+    },
+    {
+     "key": "C",
+     "text": "指令型"
+    },
+    {
+     "key": "D",
+     "text": "综合型"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "支持型 PMO 提供模板、培训与支持，控制程度最低。"
+  },
+  {
+   "uid": "gc2-07",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "2.7",
+   "stem": "下列属于事业环境因素（内部）的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "政府法规"
+    },
+    {
+     "key": "B",
+     "text": "市场条件"
+    },
+    {
+     "key": "C",
+     "text": "组织文化"
+    },
+    {
+     "key": "D",
+     "text": "社会文化"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "事业环境因素（内部）：员工的能力与绩效、组织文化、基础设施；外部：政府法规、市场条件、社会文化。"
+  },
+  {
+   "uid": "gc2-08",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "2.8",
+   "stem": "组织过程资产包括（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "组织拥有的流程、政策和程序，以及组织知识库"
+    },
+    {
+     "key": "B",
+     "text": "政府法规"
+    },
+    {
+     "key": "C",
+     "text": "市场条件"
+    },
+    {
+     "key": "D",
+     "text": "员工能力"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "组织过程资产是组织拥有的流程、政策和程序，以及组织知识库（经验、教训）。"
+  },
+  {
+   "uid": "gc2-09",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "2.9",
+   "stem": "职能型组织里，项目经理的权力很大。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "职能型组织中项目经理权力很小或没有。"
+  },
+  {
+   "uid": "gc2-10",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "2.10",
+   "stem": "项目型组织中，资源配置重复，项目结束后成员缺乏保障。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "这是项目型组织的特点与缺点。"
+  },
+  {
+   "uid": "gc2-11",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "2.11",
+   "stem": "矩阵型组织中，成员受项目经理与职能经理双重领导，容易产生职责冲突。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "这是矩阵型组织的特点。"
+  },
+  {
+   "uid": "gc2-12",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "2.12",
+   "stem": "指令型 PMO 的控制程度最高。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "指令型 PMO 直接管理和控制项目，控制程度最高。"
+  },
+  {
+   "uid": "gc2-13",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "2.13",
+   "stem": "政府法规属于事业环境因素中的内部因素。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "政府法规属于事业环境因素的外部因素。"
+  },
+  {
+   "uid": "gc2-14",
+   "chapter": 2,
+   "chapterTitle": "二、项目组织与环境",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "2.14",
+   "stem": "组织知识库（经验、教训）属于组织过程资产。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "组织过程资产包括组织的流程、政策和程序以及组织知识库。"
+  },
+  {
+   "uid": "gc3-01",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.1",
+   "stem": "项目整合管理一共有多少个工作过程？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "5 个"
+    },
+    {
+     "key": "B",
+     "text": "6 个"
+    },
+    {
+     "key": "C",
+     "text": "7 个"
+    },
+    {
+     "key": "D",
+     "text": "8 个"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "整合管理有七个工作过程：制定项目章程、制定项目管理计划、指导和管理项目工作、管理项目知识、监控项目工作、实施整体变更控制、结束项目或阶段。"
+  },
+  {
+   "uid": "gc3-02",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.2",
+   "stem": "下列哪项不属于项目整合管理的过程？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "制定项目章程"
+    },
+    {
+     "key": "B",
+     "text": "制定项目管理计划"
+    },
+    {
+     "key": "C",
+     "text": "结束项目或阶段"
+    },
+    {
+     "key": "D",
+     "text": "控制范围"
+    }
+   ],
+   "answer": "D",
+   "answerKey": "D",
+   "explanation": "控制范围属于项目范围管理，不是整合管理的过程。"
+  },
+  {
+   "uid": "gc3-03",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.3",
+   "stem": "项目章程由谁公布？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "项目经理"
+    },
+    {
+     "key": "B",
+     "text": "项目经理以外的高级管理人员（发起人）"
+    },
+    {
+     "key": "C",
+     "text": "全体项目成员"
+    },
+    {
+     "key": "D",
+     "text": "客户"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "项目章程由项目经理以外的高级管理人员（发起人）公布，不由项目经理本人发布。"
+  },
+  {
+   "uid": "gc3-04",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.4",
+   "stem": "项目章程一经批准，标志着（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "项目正式启动，并正式授权项目经理动用组织资源"
+    },
+    {
+     "key": "B",
+     "text": "项目正式结束"
+    },
+    {
+     "key": "C",
+     "text": "项目管理计划编制完成"
+    },
+    {
+     "key": "D",
+     "text": "合同正式签订"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "项目章程一经批准标志着项目正式启动，并正式授权项目经理动用组织资源。"
+  },
+  {
+   "uid": "gc3-05",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.5",
+   "stem": "关于项目章程与合同、项目管理计划的关系，正确的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "项目章程就是合同"
+    },
+    {
+     "key": "B",
+     "text": "项目章程可以替代项目管理计划"
+    },
+    {
+     "key": "C",
+     "text": "项目章程不是合同，也不能替代项目管理计划"
+    },
+    {
+     "key": "D",
+     "text": "项目章程由项目经理发布"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "项目章程不是合同，二者有区别；它也不能替代项目管理计划。"
+  },
+  {
+   "uid": "gc3-06",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.6",
+   "stem": "整合管理的特点不包括（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "综合性"
+    },
+    {
+     "key": "B",
+     "text": "全局性"
+    },
+    {
+     "key": "C",
+     "text": "系统性"
+    },
+    {
+     "key": "D",
+     "text": "单一性"
+    }
+   ],
+   "answer": "D",
+   "answerKey": "D",
+   "explanation": "整合管理具有综合性、全局性、系统性。"
+  },
+  {
+   "uid": "gc3-07",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.7",
+   "stem": "关于变更请求，说法正确的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "可以口头批准后直接实施"
+    },
+    {
+     "key": "B",
+     "text": "必须书面化，走整体变更控制流程"
+    },
+    {
+     "key": "C",
+     "text": "项目经理可随意决定"
+    },
+    {
+     "key": "D",
+     "text": "变更请求不需要记录"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "任何变更请求都必须书面化，走整体变更控制流程，不能口头直接实施。"
+  },
+  {
+   "uid": "gc3-08",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.8",
+   "stem": "“指导和管理项目工作”的典型输出是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "经验教训登记册"
+    },
+    {
+     "key": "B",
+     "text": "可交付成果"
+    },
+    {
+     "key": "C",
+     "text": "工作绩效报告"
+    },
+    {
+     "key": "D",
+     "text": "项目章程"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "指导和管理项目工作的典型输出是可交付成果。"
+  },
+  {
+   "uid": "gc3-09",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.9",
+   "stem": "“监控项目工作”的典型输出是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "工作绩效报告"
+    },
+    {
+     "key": "B",
+     "text": "可交付成果"
+    },
+    {
+     "key": "C",
+     "text": "经验教训登记册"
+    },
+    {
+     "key": "D",
+     "text": "项目章程"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "监控项目工作的典型输出是工作绩效报告；挣值分析是综合控制进度与成本的方法。"
+  },
+  {
+   "uid": "gc3-10",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "3.10",
+   "stem": "挣值分析属于哪种方法？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "综合控制进度与成本的方法"
+    },
+    {
+     "key": "B",
+     "text": "质量控制方法"
+    },
+    {
+     "key": "C",
+     "text": "风险识别方法"
+    },
+    {
+     "key": "D",
+     "text": "范围管理方法"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "挣值分析是综合控制进度与成本的方法。"
+  },
+  {
+   "uid": "gc3-11",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "3.11",
+   "stem": "项目章程由项目经理本人发布。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "项目章程由项目经理以外的高级管理人员（发起人）公布。"
+  },
+  {
+   "uid": "gc3-12",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "3.12",
+   "stem": "项目章程一经批准，标志着项目正式启动。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "项目章程一经批准标志着项目正式启动，并正式授权项目经理动用组织资源。"
+  },
+  {
+   "uid": "gc3-13",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "3.13",
+   "stem": "项目管理计划可以更新，但任何变更请求都必须书面化并走整体变更控制流程。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "变更请求必须书面化，走整体变更控制流程。"
+  },
+  {
+   "uid": "gc3-14",
+   "chapter": 3,
+   "chapterTitle": "三、项目整合管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "3.14",
+   "stem": "管理项目知识的典型输出包括经验、教训和登记册。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "管理项目知识的典型输出是经验、教训、登记册。"
+  },
+  {
+   "uid": "gc4-01",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "4.1",
+   "stem": "项目范围管理的六个过程，顺序正确的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "收集需求→规划范围管理→定义范围→WBS→确认范围→控制范围"
+    },
+    {
+     "key": "B",
+     "text": "规划范围管理→收集需求→定义范围→创建工作分解结构→确认范围→控制范围"
+    },
+    {
+     "key": "C",
+     "text": "规划范围管理→定义范围→收集需求→WBS→控制范围→确认范围"
+    },
+    {
+     "key": "D",
+     "text": "定义范围→收集需求→WBS→确认范围→控制范围→规划范围管理"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "六个过程顺序：规划范围管理、收集需求、定义范围、创建工作分解结构（WBS）、确认范围、控制范围。"
+  },
+  {
+   "uid": "gc4-02",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "4.2",
+   "stem": "WBS 最底层的工作单元称为（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "活动"
+    },
+    {
+     "key": "B",
+     "text": "工作包"
+    },
+    {
+     "key": "C",
+     "text": "里程碑"
+    },
+    {
+     "key": "D",
+     "text": "可交付成果"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "WBS 最底层的工作单元称为工作包。"
+  },
+  {
+   "uid": "gc4-03",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "4.3",
+   "stem": "WBS 应包含项目范围内的全部工作，不多不少，这遵循什么原则？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "100% 原则"
+    },
+    {
+     "key": "B",
+     "text": "80/20 原则"
+    },
+    {
+     "key": "C",
+     "text": "帕累托原则"
+    },
+    {
+     "key": "D",
+     "text": "闭环原则"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "WBS 遵循“100% 原则”：应包含项目范围内的全部工作，不多不少。"
+  },
+  {
+   "uid": "gc4-04",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "4.4",
+   "stem": "范围基准由哪三部分组成？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "项目范围说明书、WBS、WBS 词典"
+    },
+    {
+     "key": "B",
+     "text": "项目章程、WBS、进度计划"
+    },
+    {
+     "key": "C",
+     "text": "成本估算、WBS、质量计划"
+    },
+    {
+     "key": "D",
+     "text": "需求文件、合同、范围说明书"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "范围基准由项目范围说明书、WBS 和 WBS 词典三部分组成。"
+  },
+  {
+   "uid": "gc4-05",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "4.5",
+   "stem": "团队未经控制、主动增加产品功能导致范围扩大，这叫什么？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "范围确认"
+    },
+    {
+     "key": "B",
+     "text": "范围蔓延（镀金）"
+    },
+    {
+     "key": "C",
+     "text": "范围控制"
+    },
+    {
+     "key": "D",
+     "text": "范围定义"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "范围蔓延：团队未经控制，主动增加产品功能（“镀金”），导致范围扩大。"
+  },
+  {
+   "uid": "gc4-06",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "4.6",
+   "stem": "确认范围的核心是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "纠正质量缺陷"
+    },
+    {
+     "key": "B",
+     "text": "重新定义范围"
+    },
+    {
+     "key": "C",
+     "text": "接受（验收）可交付成果"
+    },
+    {
+     "key": "D",
+     "text": "编制 WBS"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "确认范围的核心是接受（验收）可交付成果，而不是纠正质量缺陷或重新定义范围。"
+  },
+  {
+   "uid": "gc4-07",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "4.7",
+   "stem": "项目范围发生变化，通常会同时影响（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "只影响进度"
+    },
+    {
+     "key": "B",
+     "text": "成本、进度和质量"
+    },
+    {
+     "key": "C",
+     "text": "只影响成本"
+    },
+    {
+     "key": "D",
+     "text": "只影响质量"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "项目范围发生变化，通常会同时影响成本、进度和质量。"
+  },
+  {
+   "uid": "gc4-08",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "4.8",
+   "stem": "WBS 最底层的工作单元叫工作包。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "WBS 最底层的工作单元称为工作包。"
+  },
+  {
+   "uid": "gc4-09",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "4.9",
+   "stem": "范围基准只包括项目范围说明书和 WBS 两部分。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "范围基准由项目范围说明书、WBS 和 WBS 词典三部分组成。"
+  },
+  {
+   "uid": "gc4-10",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "4.10",
+   "stem": "范围蔓延是团队未经控制主动增加产品功能导致范围扩大。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "范围蔓延即团队未经控制主动增加产品功能（“镀金”）。"
+  },
+  {
+   "uid": "gc4-11",
+   "chapter": 4,
+   "chapterTitle": "四、项目范围管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "4.11",
+   "stem": "确认范围的核心是纠正质量缺陷。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "确认范围的核心是接受（验收）可交付成果，不是纠正质量缺陷。"
+  },
+  {
+   "uid": "gc5-01",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.1",
+   "stem": "项目进度管理的工作过程，顺序正确的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "规划进度管理→定义活动→排列活动顺序→估算活动持续时间→制定进度计划→控制进度"
+    },
+    {
+     "key": "B",
+     "text": "规划进度管理→排列活动顺序→定义活动→估算活动持续时间→控制进度→制定进度计划"
+    },
+    {
+     "key": "C",
+     "text": "定义活动→规划进度管理→估算活动持续时间→制定进度计划→排列活动顺序→控制进度"
+    },
+    {
+     "key": "D",
+     "text": "规划进度管理→定义活动→估算活动持续时间→排列活动顺序→控制进度→制定进度计划"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "进度管理过程：规划进度管理→定义活动→排列活动顺序→估算活动持续时间→制定进度计划→控制进度。"
+  },
+  {
+   "uid": "gc5-02",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.2",
+   "stem": "以 WBS 为基础，把工作逐层分解为更小活动的方法是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "滚动计划法"
+    },
+    {
+     "key": "B",
+     "text": "活动分解技术"
+    },
+    {
+     "key": "C",
+     "text": "类比估算"
+    },
+    {
+     "key": "D",
+     "text": "参数估算"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "活动分解技术以 WBS 为基础，把工作逐层分解为更小的活动。"
+  },
+  {
+   "uid": "gc5-03",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.3",
+   "stem": "近期工作安排详细、远期工作安排粗略的计划方法是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "滚动计划法"
+    },
+    {
+     "key": "B",
+     "text": "关键路径法"
+    },
+    {
+     "key": "C",
+     "text": "三点估算法"
+    },
+    {
+     "key": "D",
+     "text": "资源平衡"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "滚动计划法：近期工作安排详细、远期工作安排粗略。"
+  },
+  {
+   "uid": "gc5-04",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.4",
+   "stem": "双代号网络图中，箭线表示（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "事件"
+    },
+    {
+     "key": "B",
+     "text": "活动"
+    },
+    {
+     "key": "C",
+     "text": "逻辑关系"
+    },
+    {
+     "key": "D",
+     "text": "里程碑"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "双代号（箭线法）中，箭线表示活动，节点表示事件。"
+  },
+  {
+   "uid": "gc5-05",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.5",
+   "stem": "双代号网络图中，虚工作（虚箭线）的作用是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "消耗时间"
+    },
+    {
+     "key": "B",
+     "text": "消耗资源"
+    },
+    {
+     "key": "C",
+     "text": "只理顺先后逻辑，不花时间、不用资源"
+    },
+    {
+     "key": "D",
+     "text": "表示活动"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "虚工作不花时间、不用资源，只用来理顺先后逻辑，是双代号独有的。"
+  },
+  {
+   "uid": "gc5-06",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.6",
+   "stem": "单代号网络图（节点法）中，节点表示（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "活动"
+    },
+    {
+     "key": "B",
+     "text": "事件"
+    },
+    {
+     "key": "C",
+     "text": "逻辑关系"
+    },
+    {
+     "key": "D",
+     "text": "时差"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "单代号（节点法）中，节点本身就是一项活动。"
+  },
+  {
+   "uid": "gc5-07",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.7",
+   "stem": "关键路径是网络图中（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "历时最短的路径"
+    },
+    {
+     "key": "B",
+     "text": "历时最长、决定项目最短完工时间的路径"
+    },
+    {
+     "key": "C",
+     "text": "活动数量最少的路径"
+    },
+    {
+     "key": "D",
+     "text": "成本最高的路径"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "关键路径是网络图中历时最长、决定项目最短完工时间的路径。"
+  },
+  {
+   "uid": "gc5-08",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.8",
+   "stem": "关键活动的总时差通常为（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "最大"
+    },
+    {
+     "key": "D",
+     "text": "不确定"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "关键活动的总时差最小，通常为 0。"
+  },
+  {
+   "uid": "gc5-09",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.9",
+   "stem": "三点估算（PERT）的期望时间公式是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "T=(Ta+Tm+Tb)/3"
+    },
+    {
+     "key": "B",
+     "text": "T=(Ta+4Tm+Tb)/6"
+    },
+    {
+     "key": "C",
+     "text": "T=(Ta+2Tm+Tb)/4"
+    },
+    {
+     "key": "D",
+     "text": "T=Ta+Tm+Tb"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "三点估算期望时间：T=（Ta+4Tm+Tb）/6，其中 Tm 为最可能时间。"
+  },
+  {
+   "uid": "gc5-10",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.10",
+   "stem": "增加资源、以成本增加为代价压缩关键路径工期，这属于（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "快速跟进"
+    },
+    {
+     "key": "B",
+     "text": "赶工"
+    },
+    {
+     "key": "C",
+     "text": "资源平衡"
+    },
+    {
+     "key": "D",
+     "text": "范围蔓延"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "赶工：增加资源、以成本增加为代价压缩关键路径工期。"
+  },
+  {
+   "uid": "gc5-11",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.11",
+   "stem": "把原本串行的活动改为并行，风险可能增加，这属于（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "赶工"
+    },
+    {
+     "key": "B",
+     "text": "快速跟进"
+    },
+    {
+     "key": "C",
+     "text": "资源平衡"
+    },
+    {
+     "key": "D",
+     "text": "迭代"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "快速跟进：把原本串行的活动改为并行，风险可能增加。"
+  },
+  {
+   "uid": "gc5-12",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "5.12",
+   "stem": "调整活动安排以平滑资源用量的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "赶工"
+    },
+    {
+     "key": "B",
+     "text": "快速跟进"
+    },
+    {
+     "key": "C",
+     "text": "资源平衡"
+    },
+    {
+     "key": "D",
+     "text": "范围蔓延"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "资源平衡：调整活动安排以平滑资源用量。"
+  },
+  {
+   "uid": "gc5-13",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "5.13",
+   "stem": "双代号网络图中，圆圈节点表示活动。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "双代号网络图中节点表示事件，箭线才表示活动。"
+  },
+  {
+   "uid": "gc5-14",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "5.14",
+   "stem": "虚工作不花时间、不用资源，只用来理顺先后逻辑，是双代号独有的。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "这是虚工作的特点。"
+  },
+  {
+   "uid": "gc5-15",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "5.15",
+   "stem": "单代号网络图中，节点本身就是一项活动。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "单代号（节点法）中节点表示活动，箭线表示逻辑关系。"
+  },
+  {
+   "uid": "gc5-16",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "5.16",
+   "stem": "关键路径是网络图中历时最长的路径。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "关键路径是历时最长、决定项目最短完工时间的路径。"
+  },
+  {
+   "uid": "gc5-17",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "5.17",
+   "stem": "快速跟进是把并行活动改为串行活动。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "快速跟进是把原本串行的活动改为并行。"
+  },
+  {
+   "uid": "gc5-18",
+   "chapter": 5,
+   "chapterTitle": "五、项目进度管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "5.18",
+   "stem": "资源平衡可以平滑资源用量。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "资源平衡是调整活动安排以平滑资源用量。"
+  },
+  {
+   "uid": "gc6-01",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.1",
+   "stem": "项目成本管理的四个工作过程，顺序正确的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "规划成本管理→估算成本→制定预算→控制成本"
+    },
+    {
+     "key": "B",
+     "text": "估算成本→规划成本管理→制定预算→控制成本"
+    },
+    {
+     "key": "C",
+     "text": "规划成本管理→制定预算→估算成本→控制成本"
+    },
+    {
+     "key": "D",
+     "text": "估算成本→制定预算→控制成本→规划成本管理"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "成本管理过程：规划成本管理→估算成本→制定预算→控制成本。"
+  },
+  {
+   "uid": "gc6-02",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.2",
+   "stem": "大部分项目的成本累计曲线呈什么形状？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "直线"
+    },
+    {
+     "key": "B",
+     "text": "S 形"
+    },
+    {
+     "key": "C",
+     "text": "U 形"
+    },
+    {
+     "key": "D",
+     "text": "抛物线"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "大部分项目的成本累计曲线呈 S 形曲线。"
+  },
+  {
+   "uid": "gc6-03",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.3",
+   "stem": "下列属于直接成本的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "项目管理人员的管理费用"
+    },
+    {
+     "key": "B",
+     "text": "直接材料费、一线工人工资"
+    },
+    {
+     "key": "C",
+     "text": "总部管理费用"
+    },
+    {
+     "key": "D",
+     "text": "公司财务费用"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "直接成本包括直接材料费、一线工人工资、专用设备租赁费；间接成本是项目管理人员的管理费用等。"
+  },
+  {
+   "uid": "gc6-04",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.4",
+   "stem": "成本偏差 CV 的计算公式是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "EV−AC"
+    },
+    {
+     "key": "B",
+     "text": "EV−PV"
+    },
+    {
+     "key": "C",
+     "text": "EV/AC"
+    },
+    {
+     "key": "D",
+     "text": "EV/PV"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "成本偏差 CV = EV − AC。"
+  },
+  {
+   "uid": "gc6-05",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.5",
+   "stem": "进度偏差 SV 的计算公式是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "EV−AC"
+    },
+    {
+     "key": "B",
+     "text": "EV−PV"
+    },
+    {
+     "key": "C",
+     "text": "EV/AC"
+    },
+    {
+     "key": "D",
+     "text": "EV/PV"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "进度偏差 SV = EV − PV。"
+  },
+  {
+   "uid": "gc6-06",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.6",
+   "stem": "成本执行指数 CPI 的计算公式是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "EV/AC"
+    },
+    {
+     "key": "B",
+     "text": "EV/PV"
+    },
+    {
+     "key": "C",
+     "text": "EV−AC"
+    },
+    {
+     "key": "D",
+     "text": "PV/AC"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "成本执行指数 CPI = EV / AC。"
+  },
+  {
+   "uid": "gc6-07",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.7",
+   "stem": "进度执行指数 SPI 的计算公式是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "EV/AC"
+    },
+    {
+     "key": "B",
+     "text": "EV/PV"
+    },
+    {
+     "key": "C",
+     "text": "EV−AC"
+    },
+    {
+     "key": "D",
+     "text": "EV−PV"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "进度执行指数 SPI = EV / PV。"
+  },
+  {
+   "uid": "gc6-08",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.8",
+   "stem": "当 CV 为负（CPI＜1）时，说明项目（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "节约"
+    },
+    {
+     "key": "B",
+     "text": "超支"
+    },
+    {
+     "key": "C",
+     "text": "进度提前"
+    },
+    {
+     "key": "D",
+     "text": "进度落后"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "CV 为负（CPI＜1）表示超支，为正是节约。"
+  },
+  {
+   "uid": "gc6-09",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.9",
+   "stem": "当 SV 为负（SPI＜1）时，说明项目（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "进度提前"
+    },
+    {
+     "key": "B",
+     "text": "进度落后"
+    },
+    {
+     "key": "C",
+     "text": "超支"
+    },
+    {
+     "key": "D",
+     "text": "节约"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "SV 为负（SPI＜1）表示进度落后，为正则是提前。"
+  },
+  {
+   "uid": "gc6-10",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.10",
+   "stem": "类比估算（自上而下）的特点是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "精度高但速度慢"
+    },
+    {
+     "key": "B",
+     "text": "精度较低、速度快"
+    },
+    {
+     "key": "C",
+     "text": "只适用于研发项目"
+    },
+    {
+     "key": "D",
+     "text": "不需要历史数据"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "类比估算参照过去类似项目，由上往下估算，精度较低、速度快。"
+  },
+  {
+   "uid": "gc6-11",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.11",
+   "stem": "自下而上估算的特点是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "先估算各活动独立成本再逐层汇总，精度高"
+    },
+    {
+     "key": "B",
+     "text": "精度低、速度快"
+    },
+    {
+     "key": "C",
+     "text": "不需要分解工作"
+    },
+    {
+     "key": "D",
+     "text": "只用于总价合同"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "自下而上估算先估算各活动独立成本，再逐层汇总出项目总成本，精度高。"
+  },
+  {
+   "uid": "gc6-12",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.12",
+   "stem": "EV（挣值）的旧称是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "BCWS"
+    },
+    {
+     "key": "B",
+     "text": "BCWP"
+    },
+    {
+     "key": "C",
+     "text": "ACWP"
+    },
+    {
+     "key": "D",
+     "text": "PV"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "EV 挣值旧称 BCWP，是已完成工作量的预算成本。"
+  },
+  {
+   "uid": "gc6-13",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.13",
+   "stem": "PV（计划价值）的旧称是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "BCWS"
+    },
+    {
+     "key": "B",
+     "text": "BCWP"
+    },
+    {
+     "key": "C",
+     "text": "ACWP"
+    },
+    {
+     "key": "D",
+     "text": "EV"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "PV 计划价值旧称 BCWS，是计划工作量的预算成本。"
+  },
+  {
+   "uid": "gc6-14",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "6.14",
+   "stem": "AC（实际成本）的旧称是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "BCWS"
+    },
+    {
+     "key": "B",
+     "text": "BCWP"
+    },
+    {
+     "key": "C",
+     "text": "ACWP"
+    },
+    {
+     "key": "D",
+     "text": "EV"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "AC 实际成本旧称 ACWP，是已完成工作量的实际成本。"
+  },
+  {
+   "uid": "gc6-15",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "6.15",
+   "stem": "成本基准经过批准、按时间段确定，不能随意改动。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "成本基准经过批准、按时间段确定，不能随意改动。"
+  },
+  {
+   "uid": "gc6-16",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "6.16",
+   "stem": "大部分项目的成本累计曲线呈 S 形。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "大部分项目的成本累计曲线呈 S 形曲线。"
+  },
+  {
+   "uid": "gc6-17",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "6.17",
+   "stem": "CV 为正说明项目超支。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "CV 为正是节约，为负才是超支。"
+  },
+  {
+   "uid": "gc6-18",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "6.18",
+   "stem": "SV 为正说明项目进度落后。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "SV 为正是进度提前，为负才是进度落后。"
+  },
+  {
+   "uid": "gc6-19",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "6.19",
+   "stem": "一线工人工资属于间接成本。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "一线工人工资属于直接成本。"
+  },
+  {
+   "uid": "gc6-20",
+   "chapter": 6,
+   "chapterTitle": "六、项目成本管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "6.20",
+   "stem": "参数估算利用历史数据与变量间的统计关系进行计算。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "参数估算利用历史数据与变量间的统计关系计算。"
+  },
+  {
+   "uid": "gc7-01",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.1",
+   "stem": "朱兰博士认为质量就是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "零缺陷"
+    },
+    {
+     "key": "B",
+     "text": "产品的适用性"
+    },
+    {
+     "key": "C",
+     "text": "高性价比"
+    },
+    {
+     "key": "D",
+     "text": "符合国家规范"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "朱兰博士认为质量就是产品的适用性，不是零缺陷或高性价比。"
+  },
+  {
+   "uid": "gc7-02",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.2",
+   "stem": "产品质量由谁定义？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "生产者"
+    },
+    {
+     "key": "B",
+     "text": "客户"
+    },
+    {
+     "key": "C",
+     "text": "项目经理"
+    },
+    {
+     "key": "D",
+     "text": "质量部门"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "产品质量由客户定义，而不是由生产者定义。"
+  },
+  {
+   "uid": "gc7-03",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.3",
+   "stem": "戴明环 PDCA 的四个环节是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "计划、执行、检查、处理"
+    },
+    {
+     "key": "B",
+     "text": "计划、设计、检查、改进"
+    },
+    {
+     "key": "C",
+     "text": "预测、执行、控制、分析"
+    },
+    {
+     "key": "D",
+     "text": "规划、实施、验证、总结"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "PDCA 是计划（Plan）、执行（Do）、检查（Check）、处理（Act）四个环节。"
+  },
+  {
+   "uid": "gc7-04",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.4",
+   "stem": "六西格玛（6σ）的核心是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "追求零缺陷生产"
+    },
+    {
+     "key": "B",
+     "text": "提高产量"
+    },
+    {
+     "key": "C",
+     "text": "降低成本"
+    },
+    {
+     "key": "D",
+     "text": "缩短工期"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "六西格玛（6σ）的核心是追求零缺陷生产。"
+  },
+  {
+   "uid": "gc7-05",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.5",
+   "stem": "为检查、评定质量而投入的成本属于（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "预防成本"
+    },
+    {
+     "key": "B",
+     "text": "评估成本"
+    },
+    {
+     "key": "C",
+     "text": "内部故障成本"
+    },
+    {
+     "key": "D",
+     "text": "外部故障成本"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "评估成本是为检查、评定质量而投入，如工序检验、检测、审核。"
+  },
+  {
+   "uid": "gc7-06",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.6",
+   "stem": "技术培训、质量规划、预防措施属于（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "预防成本"
+    },
+    {
+     "key": "B",
+     "text": "评估成本"
+    },
+    {
+     "key": "C",
+     "text": "内部故障成本"
+    },
+    {
+     "key": "D",
+     "text": "外部故障成本"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "预防成本是为防止缺陷发生而投入，如技术培训、质量规划、预防措施。"
+  },
+  {
+   "uid": "gc7-07",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.7",
+   "stem": "交付客户后造成的损失（维修、违约赔偿、投诉处理）属于（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "预防成本"
+    },
+    {
+     "key": "B",
+     "text": "评估成本"
+    },
+    {
+     "key": "C",
+     "text": "内部故障成本"
+    },
+    {
+     "key": "D",
+     "text": "外部故障成本"
+    }
+   ],
+   "answer": "D",
+   "answerKey": "D",
+   "explanation": "外部故障成本是交付客户后造成的损失，如维修、违约赔偿、投诉处理。"
+  },
+  {
+   "uid": "gc7-08",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.8",
+   "stem": "验收前未满足要求造成的损失（废次品损失、返修返工）属于（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "预防成本"
+    },
+    {
+     "key": "B",
+     "text": "评估成本"
+    },
+    {
+     "key": "C",
+     "text": "内部故障成本"
+    },
+    {
+     "key": "D",
+     "text": "外部故障成本"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "内部故障成本是验收前未满足要求造成的损失，如废次品损失、返修返工费用。"
+  },
+  {
+   "uid": "gc7-09",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.9",
+   "stem": "从人、机、料、法、环等侧面系统排查并分类质量原因的工具是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "排列图"
+    },
+    {
+     "key": "B",
+     "text": "因果图（鱼骨图、石川图）"
+    },
+    {
+     "key": "C",
+     "text": "控制图"
+    },
+    {
+     "key": "D",
+     "text": "直方图"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "因果图（鱼骨图、石川图）从人、机、料、法、环等侧面系统排查并分类质量原因。"
+  },
+  {
+   "uid": "gc7-10",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.10",
+   "stem": "识别“少数几类问题占全部缺陷的大部分”的工具是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "因果图"
+    },
+    {
+     "key": "B",
+     "text": "排列图（帕累托图）"
+    },
+    {
+     "key": "C",
+     "text": "控制图"
+    },
+    {
+     "key": "D",
+     "text": "散点图"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "排列图（帕累托图）用来识别“少数几类问题占全部缺陷的大部分”。"
+  },
+  {
+   "uid": "gc7-11",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.11",
+   "stem": "带有上、下控制界限，数据超出界限即停工调整，用于过程监控的工具是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "因果图"
+    },
+    {
+     "key": "B",
+     "text": "排列图"
+    },
+    {
+     "key": "C",
+     "text": "控制图"
+    },
+    {
+     "key": "D",
+     "text": "检查表"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "控制图带有上、下控制界限，数据超出界限即停工调整，用于过程监控。"
+  },
+  {
+   "uid": "gc7-12",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.12",
+   "stem": "管理质量与控制质量的区别是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "管理质量是预防性、保障性的过程；控制质量是纠偏性、把关性的过程"
+    },
+    {
+     "key": "B",
+     "text": "两者完全相同"
+    },
+    {
+     "key": "C",
+     "text": "管理质量只做事后检验"
+    },
+    {
+     "key": "D",
+     "text": "控制质量是预防性的"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "管理质量是预防性、保障性的过程；控制质量是纠偏性、把关性的过程。"
+  },
+  {
+   "uid": "gc7-13",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.13",
+   "stem": "只靠事后挑出不合格品的质量管理水平是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "质量检验"
+    },
+    {
+     "key": "B",
+     "text": "质量保证"
+    },
+    {
+     "key": "C",
+     "text": "质量改进"
+    },
+    {
+     "key": "D",
+     "text": "全面质量管理"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "质量检验只靠事后挑出不合格品。"
+  },
+  {
+   "uid": "gc7-14",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.14",
+   "stem": "全员、全过程、以客户为中心的质量文化属于（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "质量检验"
+    },
+    {
+     "key": "B",
+     "text": "质量控制"
+    },
+    {
+     "key": "C",
+     "text": "质量保证"
+    },
+    {
+     "key": "D",
+     "text": "全面质量管理"
+    }
+   ],
+   "answer": "D",
+   "answerKey": "D",
+   "explanation": "全面质量管理是全员、全过程、以客户为中心的质量文化。"
+  },
+  {
+   "uid": "gc7-15",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "7.15",
+   "stem": "建立体系向客户提供信任属于哪种质量管理水平？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "质量检验"
+    },
+    {
+     "key": "B",
+     "text": "质量控制"
+    },
+    {
+     "key": "C",
+     "text": "质量保证"
+    },
+    {
+     "key": "D",
+     "text": "质量改进"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "质量保证是建立体系向客户提供信任。"
+  },
+  {
+   "uid": "gc7-16",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "7.16",
+   "stem": "朱兰认为质量就是零缺陷。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "朱兰博士认为质量就是产品的适用性，不是零缺陷或高性价比。"
+  },
+  {
+   "uid": "gc7-17",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "7.17",
+   "stem": "产品质量由生产者定义。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "产品质量由客户定义，而不是由生产者定义。"
+  },
+  {
+   "uid": "gc7-18",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "7.18",
+   "stem": "PDCA 包括计划、执行、检查、处理四个环节。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "戴明环 PDCA 是计划、执行、检查、处理四个环节。"
+  },
+  {
+   "uid": "gc7-19",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "7.19",
+   "stem": "内部故障成本发生在验收前。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "内部故障成本是验收前未满足要求造成的损失。"
+  },
+  {
+   "uid": "gc7-20",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "7.20",
+   "stem": "控制图用于过程监控，数据超出界限就要停工调整。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "控制图带有上下控制界限，数据超出界限即停工调整。"
+  },
+  {
+   "uid": "gc7-21",
+   "chapter": 7,
+   "chapterTitle": "七、项目质量管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "7.21",
+   "stem": "管理质量是纠偏性、把关性的过程。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "管理质量是预防性、保障性的过程；控制质量才是纠偏性、把关性的过程。"
+  },
+  {
+   "uid": "gc8-01",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.1",
+   "stem": "下列哪个不是识别风险的方法？（　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "SWOT 分析"
+    },
+    {
+     "key": "B",
+     "text": "头脑风暴"
+    },
+    {
+     "key": "C",
+     "text": "德尔菲法"
+    },
+    {
+     "key": "D",
+     "text": "控制图"
+    }
+   ],
+   "answer": "D",
+   "answerKey": "D",
+   "explanation": "识别风险的方法有 SWOT 分析、头脑风暴、德尔菲法、访谈等；控制图是质量控制工具。"
+  },
+  {
+   "uid": "gc8-02",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.2",
+   "stem": "决策树中，方块（□）表示（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "决策节点（由人主动挑方案）"
+    },
+    {
+     "key": "B",
+     "text": "状态/机会节点"
+    },
+    {
+     "key": "C",
+     "text": "结果节点"
+    },
+    {
+     "key": "D",
+     "text": "终点"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "方块（□）是决策节点，由人主动挑方案。"
+  },
+  {
+   "uid": "gc8-03",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.3",
+   "stem": "决策树中，圆形（○）表示（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "决策节点"
+    },
+    {
+     "key": "B",
+     "text": "状态/机会节点（运气、外部情况说了算）"
+    },
+    {
+     "key": "C",
+     "text": "收益节点"
+    },
+    {
+     "key": "D",
+     "text": "根节点"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "圆形（○）是状态/机会节点，由运气、外部情况决定。"
+  },
+  {
+   "uid": "gc8-04",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.4",
+   "stem": "通过不参与导致风险的活动来消除威胁，适合高概率、高影响风险，这属于（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "规避风险"
+    },
+    {
+     "key": "B",
+     "text": "转移风险"
+    },
+    {
+     "key": "C",
+     "text": "减轻风险"
+    },
+    {
+     "key": "D",
+     "text": "接受风险"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "规避风险是通过不参与导致风险的活动来消除威胁，适合高概率、高影响风险。"
+  },
+  {
+   "uid": "gc8-05",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.5",
+   "stem": "通过保险、外包、担保把风险后果转给第三方的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "规避风险"
+    },
+    {
+     "key": "B",
+     "text": "转移风险"
+    },
+    {
+     "key": "C",
+     "text": "减轻风险"
+    },
+    {
+     "key": "D",
+     "text": "接受风险"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "转移风险通过保险、外包、担保等把风险后果转给第三方。"
+  },
+  {
+   "uid": "gc8-06",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.6",
+   "stem": "转移风险的特点是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "改变风险自身的大小和性质"
+    },
+    {
+     "key": "B",
+     "text": "不改变风险自身的大小和性质"
+    },
+    {
+     "key": "C",
+     "text": "彻底消除风险"
+    },
+    {
+     "key": "D",
+     "text": "增加风险概率"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "转移风险不改变风险自身的大小和性质。"
+  },
+  {
+   "uid": "gc8-07",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.7",
+   "stem": "采取措施降低风险发生的概率或影响的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "规避"
+    },
+    {
+     "key": "B",
+     "text": "转移"
+    },
+    {
+     "key": "C",
+     "text": "减轻"
+    },
+    {
+     "key": "D",
+     "text": "接受"
+    }
+   ],
+   "answer": "C",
+   "answerKey": "C",
+   "explanation": "减轻风险是采取措施降低风险发生的概率或影响。"
+  },
+  {
+   "uid": "gc8-08",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.8",
+   "stem": "主动或被动地承担风险后果的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "规避"
+    },
+    {
+     "key": "B",
+     "text": "转移"
+    },
+    {
+     "key": "C",
+     "text": "减轻"
+    },
+    {
+     "key": "D",
+     "text": "接受"
+    }
+   ],
+   "answer": "D",
+   "answerKey": "D",
+   "explanation": "接受风险是主动或被动地承担风险后果。"
+  },
+  {
+   "uid": "gc8-09",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.9",
+   "stem": "超出项目权限的风险应该（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "自行处理"
+    },
+    {
+     "key": "B",
+     "text": "上报给更高层级处理"
+    },
+    {
+     "key": "C",
+     "text": "忽略"
+    },
+    {
+     "key": "D",
+     "text": "转移"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "上报风险：超出项目权限的风险上报给更高层级处理。"
+  },
+  {
+   "uid": "gc8-10",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.10",
+   "stem": "针对机会（正面风险）的三种应对策略是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "规避、转移、减轻"
+    },
+    {
+     "key": "B",
+     "text": "开拓、分享、提高"
+    },
+    {
+     "key": "C",
+     "text": "接受、上报、减轻"
+    },
+    {
+     "key": "D",
+     "text": "开拓、转移、接受"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "针对机会（正面风险）的三种应对策略：开拓、分享、提高。"
+  },
+  {
+   "uid": "gc8-11",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.11",
+   "stem": "通过合作等方式共同享有机会的策略是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "开拓"
+    },
+    {
+     "key": "B",
+     "text": "分享"
+    },
+    {
+     "key": "C",
+     "text": "提高"
+    },
+    {
+     "key": "D",
+     "text": "接受"
+    }
+   ],
+   "answer": "B",
+   "answerKey": "B",
+   "explanation": "分享：通过合作等方式共同享有机会。"
+  },
+  {
+   "uid": "gc8-12",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "choice",
+   "typeTitle": "选择题",
+   "no": "8.12",
+   "stem": "分配最优秀资源、确保机会出现的是（　）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "开拓"
+    },
+    {
+     "key": "B",
+     "text": "分享"
+    },
+    {
+     "key": "C",
+     "text": "提高"
+    },
+    {
+     "key": "D",
+     "text": "接受"
+    }
+   ],
+   "answer": "A",
+   "answerKey": "A",
+   "explanation": "开拓：分配最优秀资源，确保机会出现。"
+  },
+  {
+   "uid": "gc8-13",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "8.13",
+   "stem": "决策树中方块表示由外部随机情况决定的节点。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "方块是决策节点，由人主动挑方案；圆形才是状态/机会节点。"
+  },
+  {
+   "uid": "gc8-14",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "8.14",
+   "stem": "决策树中圆形表示状态/机会节点。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "圆形（○）是状态/机会节点。"
+  },
+  {
+   "uid": "gc8-15",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "8.15",
+   "stem": "转移风险不改变风险自身的大小和性质。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "转移风险只是把后果转给第三方，不改变风险自身的大小和性质。"
+  },
+  {
+   "uid": "gc8-16",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "8.16",
+   "stem": "规避风险适合低概率、低影响的风险。（　）",
+   "options": [],
+   "answer": "×",
+   "answerKey": "F",
+   "explanation": "规避风险适合高概率、高影响风险。"
+  },
+  {
+   "uid": "gc8-17",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "8.17",
+   "stem": "SWOT 分析、德尔菲法都可以用来识别风险。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "识别风险的方法包括 SWOT 分析、头脑风暴、德尔菲法、访谈等。"
+  },
+  {
+   "uid": "gc8-18",
+   "chapter": 8,
+   "chapterTitle": "八、项目风险管理",
+   "type": "judge",
+   "typeTitle": "判断题",
+   "no": "8.18",
+   "stem": "提高策略是提高机会发生的概率或正面影响。（　）",
+   "options": [],
+   "answer": "√",
+   "answerKey": "T",
+   "explanation": "提高：提高机会发生的概率或正面影响。"
+  }
+ ],
+ "appendix": []
+}
